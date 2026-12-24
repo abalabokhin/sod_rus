@@ -21066,7 +21066,7 @@ I encountered a strange man lurking in my quarters in the Ducal Palace. He did n
 @53481 = ~I should have expected this.~ [BD53481]
 @53482 = ~Rasaad... don't look at me like that.~
 @53483 = ~What do you mean by that?~
-@53484 = ~Go away. Go away! ~
+@53484 = ~Go away. Go away!~
 @53485 = ~How? How do I look at you? What do you see in my gaze?~ [BD53485]
 @53486 = ~Coldness and disdain.~
 @53487 = ~This has all been a terrible misunderstanding. Please Rasaad, you have to believe me.~
@@ -28517,7 +28517,7 @@ I fought my way through the crusade siege camp's perimeter guard. Now to see wha
 
 I have some time to scout the crusader camp, but should leave soon to find a way inside Bridgefort.
 
-I followed Corwin's advice and escaped the crusade's cage without alerting the camp. We now have a chance to explore the area unchallenged. How long that will last, I don't know~
+I followed Corwin's advice and escaped the crusade's cage without alerting the camp. We now have a chance to explore the area unchallenged. How long that will last, I don't know.~
 @59748 = ~The Siege of Dragonspear
 
 Boareskyr Bridge has been magically warded and I can't cross it.
@@ -43117,9 +43117,9 @@ Eventually, she shares with you that her goblin tribe was a vicious and brutal o
 One night, a goblin scouting party came across a deer caught in a thicket of brambles. They killed the animal and carried it triumphantly back to camp. M'Khiin waited until the others had stuffed themselves on raw meat and fallen into a post-meal stupor, then crept away. 
 
 She's been on her own ever since and has found herself persecuted by humans at every turn. She joined Baeloth Barrityl with the understanding that she would be presented as an "exhibit" but not made to actually fight—a promise Baeloth broke the minute the opportunity presented itself.~
-@69605 = ~MINSC proudly proclaims himself a berserker warrior from the nation of Rashemen. He is currently undertaking his dejemma, a ritual journey all young Rashemi men undergo. 
+@69605 = ~MINSC proudly proclaims himself a berserker warrior from the nation of Rashemen. He is currently undertaking his dajemma, a ritual journey all young Rashemi men undergo.
 
-His companion Dynaheir, whom he protects as part of his mission, is never far from his side. Dynaheir apparently has some interest in seeing the crusade stopped, and Minsc will follow wherever she leads. Indeed, "his witch," as Minsc calls her, is one of the few people from whom he will take direction. 
+His companion Dynaheir, whom he protects as part of his mission, is never far from his side. Dynaheir apparently has some interest in seeing the crusade stopped, and Minsc will follow wherever she leads. Indeed, "his witch," as Minsc calls her, is one of the few people from whom he will take direction.
 
 He also gives great weight to the "words" of his miniature giant space hamster, Boo. Neither you nor your other companions can hear Boo speak. It's possible Minsc has taken too many blows to the head. Still, his great strength and berserker rage should prove a danger to the crusaders you encounter.~
 @69606 = ~When asked about her past, NEERA says little. She alludes to an "interesting" childhood as her wild magic powers developed, as well as a difficult time pursued by Red Wizards who wanted to study her and kill her (not necessarily in that order). She seems more interested in the future—preferably a future where a fellow wild mage named Adoy no longer speaks in her mind. 
